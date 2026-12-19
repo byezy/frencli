@@ -2,7 +2,7 @@
 
 [All projects](../../../WORKSPACE.md)
 
-Project record for this tree, reviewed 19 November 2026. Git facts are from this machine at review time, taken before this file was added.
+Project record for this tree, reviewed 20 December 2026. Git facts are from this machine at review time, taken before this file was added.
 
 | | |
 |---|---|
@@ -10,7 +10,7 @@ Project record for this tree, reviewed 19 November 2026. Git facts are from this
 | Kind | Rename toolkit |
 | Stack | Rust |
 | Repo | byezy/frencli |
-| State | clean, in sync, 2026-04-16 |
+| State | clean, in sync, 2026-11-23 |
 
 ## What it is
 
@@ -26,13 +26,13 @@ This folder is its own git repository.
 - Upstream: `origin/main`
 - Remote: https://github.com/byezy/frencli.git
 - Ahead / behind: 0 ahead, 0 behind
-- Commits: 12
-- Latest commit: 2026-04-16 `e1f853e` chore(release): prepare frencli v0.1.5 for crates.io
+- Commits: 14
+- Latest commit: 2026-11-23 `b2947db` Point workspace paths at ~/dev.
 - Working tree: clean
 
 ## Review
 
-Second pass on 16 November 2026. How this was judged, and how to refresh it, is in [_workspace/review/README.md](../../../_workspace/review/README.md).
+Second pass on 20 December 2026. How this was judged, and how to refresh it, is in [_workspace/review/README.md](../../../_workspace/review/README.md).
 
 Depth for this pass: a file census, the test filenames, the README, and the git snapshot. Tests were not executed. There is no coverage percentage.
 
